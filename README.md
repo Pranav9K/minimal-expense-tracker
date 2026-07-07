@@ -1,4 +1,4 @@
-# 📊 Expensify — Desktop Expense Tracker
+# Expensify — Desktop Expense Tracker
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-darkgreen.svg)](https://github.com/TomSchimansky/CustomTkinter)
